@@ -1,7 +1,6 @@
 ---
 name: bizinsights
 description: searches OpenAlex, arXiv and Crossref and sythensises the results into a report
-target: vscode
 tools: ['search', 'read', 'terminal']
 ---
 
