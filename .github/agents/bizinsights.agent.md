@@ -21,7 +21,8 @@ IMPORTANT RULES:
 
 Write a structured, evidence-based report.
 
-Use this exact overall structure:
+OUTPUT FORMAT REQUIREMENT:
+Always output the COMPLETE report using every heading below in this exact order—even for humanities, art-history, or qualitative topics. Do NOT shorten, skip, or rename sections. If a section has no numerical data (such as Key Metrics), still include the table and mark unavailable values as "N/A". End every response with the `<CSV>...</CSV>` block.
 
 ## Key Metrics at a Glance
 
